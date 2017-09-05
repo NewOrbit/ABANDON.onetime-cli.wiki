@@ -126,6 +126,11 @@ To avoid double entries in target process you need to configure where time is re
 onetime config set tp bug-time <value> where value: ['both', 'bug', 'user-story', 'both']
 ```
 
+Setting the `story-time` option to true will allow you to log time directly to a user-story. If it is false (default), you will only be able to log time to a task/bug on a story.
+```
+onetime config set tp story-time <value> where value: ['true', 'false']
+```
+
 ### Directory specific defaults
 
 In case you want to avoid selecting the project every time you add a time *from a specific directory* you can add a `.onetime` file to the directory with the following content:
