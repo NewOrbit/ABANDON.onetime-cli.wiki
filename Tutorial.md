@@ -121,10 +121,11 @@ and to clear it:
 onetime config clear
 ```
 
-To avoid double entries in target process you need to configure where time is recorded (default is both):
-```
-onetime config set tp bug-time <value> where value: ['both', 'bug', 'user-story', 'both']
-```
+~~To avoid double entries in target process you need to configure where time is recorded (default is both):~~
+
+~~onetime config set tp bug-time <value> where value: ['both', 'bug', 'user-story', 'both']~~
+
+**Note: We no longer need to configure bug-time in onetime. This is being replaced by TP's custom field where we can set the values for bug-time there and onetime will read that value.**
 
 Setting the `story-time` option to true will allow you to log time directly to a user-story. If it is false (default), you will only be able to log time to a task/bug on a story.
 ```
